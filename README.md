@@ -1,12 +1,13 @@
 # Loom Bench
 
-A free app for drawing, laying out and building wiring looms, for Mac and Windows.
+A free app for drawing, laying out and building wiring looms, for Mac, Windows, Android and iPhone.
 
 - Over 2,400 plugs in the list, sorted by car brand, with pins and seals where they're known
 - Drag from pin to pin to run wires, then set the loom out and enter its real lengths
 - See the finished loom, and print the cut list, parts list and pinouts
 - Keep track of your own stock
-- Works without the internet, and your looms stay on your own computer
+- Connect your phone over your own Wi-Fi, with looms and stock kept the same on both
+- Works without the internet, and your looms stay on your own computer and any phone you connect
 
 **[Download the latest version](https://github.com/a1999-ctrl/loom-bench/releases/latest)**
 
@@ -34,6 +35,28 @@ You need 64-bit Windows. This is a first test version, so please report anything
 1. Download the **Windows** zip. Right-click it, choose **Extract All**, then run the **Setup** file inside.
 2. If you see "Windows protected your PC", choose **More info**, then **Run anyway**. It shows because the app isn't signed with a paid certificate.
 3. Open Loom Bench from the desktop shortcut.
+
+## Use it on your phone
+
+You need version 1.1.1 or newer on the computer, with the phone and computer on the same Wi-Fi.
+
+**iPhone**
+
+1. On the computer, choose **Phone** at the top, then **Turn on**. If it asks about your network, choose Allow.
+2. Point the iPhone's camera at the code and open the link in Safari.
+3. Tap **Share**, then **Add to Home Screen**.
+
+There's nothing to download. The iPhone version opens from your computer, so the computer has to be awake with Loom Bench open.
+
+**Android**
+
+1. On the phone, download the **Android** file, open it and allow the install. Android warns you because the app isn't from Google Play.
+2. On the computer, choose **Phone**, then **Turn on**.
+3. Point the phone's camera at the code, open the link, then choose **Open in the app**.
+
+The Android app also works away from the computer, and catches up when both are back on the same Wi-Fi. It's new and hasn't been tried on many phones, so please report anything that goes wrong.
+
+Only turn on **Phone** on Wi-Fi you trust, such as at home.
 
 ## Updates
 

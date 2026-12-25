@@ -30,7 +30,7 @@ Your Mac blocks it because Apple hasn't approved the app. The command clears the
 
 ## Install on Windows
 
-You need 64-bit Windows. This is a first test version, so please report anything that goes wrong.
+You need 64-bit Windows.
 
 1. Download the **Windows** zip. Right-click it, choose **Extract All**, then run the **Setup** file inside.
 2. If you see "Windows protected your PC", choose **More info**, then **Run anyway**. It shows because the app isn't signed with a paid certificate.

@@ -43,4 +43,4 @@ Download the new version and install it over the old one. Your looms are kept.
 
 The app has its own guides under **Help**. For everything else, [join the Discord](https://discord.gg/DS54y3YYp3).
 
-Check every pin, wire size and fuse against the right diagram for your car before you build. Loom Bench isn't connected with any car or plug maker. Plug photos are from Auto Click and Auto Connectors, used with their permission.
+Check every pin, wire size and fuse against the right diagram for your car before you build. Loom Bench isn't connected with any car or plug maker. Plug photos are used with permission, and the app says who each one is from.
